@@ -1,0 +1,1 @@
+Para la instalación de Mercurial, realizaremos los siguientes pasos: 

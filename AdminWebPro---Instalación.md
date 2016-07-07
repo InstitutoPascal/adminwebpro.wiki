@@ -6,5 +6,6 @@ Estos son los pasos para instalar el sistema:
 
 [Creación de un repositorio ](https://github.com/InstitutoPascal/adminwebpro/wiki/Creaci%C3%B3n-de-repositorio)
 
-Clonado de repositorio
+[Clonado del repositorio ](https://github.com/InstitutoPascal/adminwebpro/wiki/Clonado-del-repositorio)
+
 

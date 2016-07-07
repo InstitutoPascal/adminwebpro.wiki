@@ -1,6 +1,6 @@
 Estos son los pasos para instalar el sistema: 
 
-[Instalación de Web2PY](https://github.com/InstitutoPascal/adminwebpro/wiki/_new)
+[Instalación de Web2PY](https://github.com/InstitutoPascal/adminwebpro/wiki/Instalaci%C3%B3n-de-Web2Py)
 
 [Instalación de Mercurial](https://github.com/InstitutoPascal/adminwebpro/wiki/Instalaci%C3%B3n-de-Mercurial)
 

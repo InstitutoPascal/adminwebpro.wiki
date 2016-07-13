@@ -1,4 +1,4 @@
-#Altas, bajas y modificaciones de productos
+
 
 Esta funcionalidad le permitirá introducir un nuevo producto a la base de datos.
 Además le permitirá buscar los productos ya existentes para poder modificarlos o borrarlos.

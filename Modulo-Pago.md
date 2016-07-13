@@ -5,3 +5,5 @@ Esta es la Pagina Modulo de Pago
 [Generar Orden de Pago](https://github.com/InstitutoPascal/adminwebpro/wiki/Generar-Orden-de-Pago)
 
 [Generar Reporte de Pagos](https://github.com/InstitutoPascal/adminwebpro/wiki/Generar-Reporte-de-pagos)
+
+[ABM Cuentas Bancarias](https://github.com/InstitutoPascal/adminwebpro/wiki/ABM-Cuenta-Bancaria)

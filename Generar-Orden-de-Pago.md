@@ -1,0 +1,1 @@
+Se debe buscar el prveedor al cual emitir una orden de pago. Tendra que llenarse los campos de tipo numerico con el numero de orden de pago y el de fecha de la emision de la orden de pago. Un campo con el Importe pendiente a pagar, el tipo de comprobante.

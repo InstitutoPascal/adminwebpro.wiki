@@ -5,3 +5,5 @@ Esta es la página principal del sistema AdminWebPro. De esta página se acceder
 [Módulo Stock](https://github.com/InstitutoPascal/adminwebpro/wiki/M%C3%B3dulo-Stock)
 
 [Modulo Pago](https://github.com/InstitutoPascal/adminwebpro/wiki/Modulo-Pago)
+
+[Módulo Compras](https://github.com/InstitutoPascal/adminwebpro/wiki/Módulo-Compras)
